@@ -6,7 +6,7 @@ Battlefield™ 6 is a large-scale first-person shooter published by Electronic A
 
 ## 📥 Download Cheat For Battlefield™ 6
 
-[![DOWNLOAD BATTLEFIELD 6 CHEAT](https://img.shields.io/badge/DOWNLOAD-BATTLEFIELD_6_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD BATTLEFIELD 6 CHEAT](https://img.shields.io/badge/DOWNLOAD-BATTLEFIELD_6_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be careful when accessing unfamiliar files, and never share your EA account credentials with third-party services.
 
